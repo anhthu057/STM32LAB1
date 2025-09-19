@@ -1,0 +1,22 @@
+08:37:10 **** Incremental Build of configuration Debug for project exercise4 ****
+make -j16 all 
+arm-none-eabi-gcc -o "exercise4.elf" @"objects.list"   -mcpu=cortex-m3 -T"C:\Users\AnhThu\STM32CubeIDE\workspace_1.7.0\exercise4\STM32F103C6UX_FLASH.ld" --specs=nosys.specs -Wl,-Map="exercise4.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: exercise4.elf
+ 
+arm-none-eabi-size   exercise4.elf 
+arm-none-eabi-objdump -h -S  exercise4.elf  > "exercise4.list"
+arm-none-eabi-objcopy  -O ihex  exercise4.elf  "exercise4.hex"
+arm-none-eabi-objcopy  -O binary  exercise4.elf  "exercise4.bin"
+   text	   data	    bss	    dec	    hex	filename
+   5632	     24	   1568	   7224	   1c38	exercise4.elf
+Finished building: default.size.stdout
+ 
+Finished building: exercise4.hex
+Finished building: exercise4.bin
+ 
+ 
+Finished building: exercise4.list
+ 
+
+08:37:10 Build Finished. 0 errors, 0 warnings. (took 449ms)
+
